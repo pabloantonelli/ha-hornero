@@ -15,9 +15,9 @@ device with connection sensors, the pairing QR as an image, and buttons.
   senders you choose can trigger automations.
 - Ready-made blueprints and Node-RED subflows.
 
-Links: [Installation and guide](https://github.com/pabloantonelli/hornero#readme)
+Links: [Installation and guide](https://github.com/pabloantonelli/ha-hornero#readme)
 · [Service reference](DOCS.md)
-· [Upgrading](https://github.com/pabloantonelli/hornero/blob/main/MIGRATION.md)
+· [Upgrading](https://github.com/pabloantonelli/ha-hornero/blob/main/MIGRATION.md)
 
 > Hornero uses an unofficial interface to WhatsApp. Accounts can be blocked for
 > automated or unusual activity. Do not use it for bulk or unsolicited

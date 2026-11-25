@@ -85,6 +85,6 @@ friends), which v3 still accepted, have been removed.
 ## Rolling back
 
 v3 remains tagged and released. Install it from the
-[v3.5.0 release](https://github.com/pabloantonelli/hornero/releases/tag/v3.5.0),
+[v3.5.0 release](https://github.com/pabloantonelli/ha-hornero/releases/tag/v3.5.0),
 restart Home Assistant Core and pair again. Rolling back also means
 re-pairing: the two add-ons never share storage.

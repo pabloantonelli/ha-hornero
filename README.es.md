@@ -60,7 +60,7 @@ algo que vive en tu casa y lleva mensajes.
    **Repositorios** y agregá:
 
    ```text
-   https://github.com/pabloantonelli/hornero
+   https://github.com/pabloantonelli/ha-hornero
    ```
 
 2. **Instalá Hornero** desde la tienda. La imagen viene compilada, así que se

@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 Report security issues privately through
-[GitHub Security Advisories](https://github.com/pabloantonelli/hornero/security/advisories/new),
+[GitHub Security Advisories](https://github.com/pabloantonelli/ha-hornero/security/advisories/new),
 not as a public issue.
 
 Include what the problem is, how to reproduce it, and what an attacker could do

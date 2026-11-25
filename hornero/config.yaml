@@ -3,7 +3,7 @@ name: Hornero
 version: "4.3.0"
 slug: hornero
 description: Send and receive WhatsApp messages from Home Assistant, powered by Baileys
-url: "https://github.com/pabloantonelli/hornero"
+url: "https://github.com/pabloantonelli/ha-hornero"
 image: ghcr.io/pabloantonelli/hornero-{arch}
 homeassistant_api: true
 hassio_api: true

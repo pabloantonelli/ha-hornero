@@ -57,7 +57,7 @@ something that lives in your home and carries messages.
    Add-on Store**, open the ⋮ menu, choose **Repositories**, and add:
 
    ```text
-   https://github.com/pabloantonelli/hornero
+   https://github.com/pabloantonelli/ha-hornero
    ```
 
 2. **Install Hornero** from the store. The image is prebuilt, so it downloads

@@ -6,7 +6,7 @@ blueprint:
     state. Use it for a door left open, a washing machine finishing, or
     anything else worth a message.
   domain: automation
-  source_url: https://github.com/pabloantonelli/hornero/blob/main/blueprints/automation/hornero/notify.yaml
+  source_url: https://github.com/pabloantonelli/ha-hornero/blob/main/blueprints/automation/hornero/notify.yaml
   input:
     trigger_entity:
       name: Entity to watch

@@ -6,7 +6,7 @@ blueprint:
     session, so you find out right away instead of discovering it when a
     message never arrives. Pair the phone again from the Hornero panel.
   domain: automation
-  source_url: https://github.com/pabloantonelli/hornero/blob/main/blueprints/automation/hornero/session-lost.yaml
+  source_url: https://github.com/pabloantonelli/ha-hornero/blob/main/blueprints/automation/hornero/session-lost.yaml
   input:
     connection_entity:
       name: Hornero connection sensor

@@ -1,7 +1,7 @@
 # Hornero — service and event reference
 
 Service and event reference. For installation and upgrading, see the
-[project README](https://github.com/pabloantonelli/hornero#readme).
+[project README](https://github.com/pabloantonelli/ha-hornero#readme).
 
 ## The services at a glance
 
