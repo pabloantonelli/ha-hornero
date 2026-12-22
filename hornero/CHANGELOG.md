@@ -1,5 +1,17 @@
 # Changelog
 
+## 4.3.1
+
+### ⬆️ Dependencies
+
+- Upgrade `baileys` from `7.0.0-rc14` to stable `7.3.0`, `axios` to `1.23.0`,
+  `jsdom` to `31.3.0`, and `vitest` to `5.1.2`.
+- Fix transitive `ws` (high) and `semver` (moderate) advisories reported by
+  `npm audit`.
+- Upgrade add-on base image (`ghcr.io/hassio-addons/base/*`) to `22.0.0`
+  (Alpine 3.25.1).
+- Update GitHub Actions workflows and `home-assistant/builder` to `2026.03.2`.
+
 ## 4.3.0
 
 ### ✨ Changed
