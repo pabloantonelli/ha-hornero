@@ -26,7 +26,7 @@ jobs:
         arch: [aarch64, amd64]
     steps:
       - name: ⤵️ Check out code from GitHub
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: ℹ️ Gather add-on information
         id: information
@@ -35,7 +35,7 @@ jobs:
           path: ./hornero
 
       - name: 🔑 Log in to the GitHub Container Registry
-        uses: docker/login-action@v3
+        uses: docker/login-action@v4
         with:
           registry: ghcr.io
           username: ${{ github.repository_owner }}
@@ -46,7 +46,7 @@ jobs:
       - name: 🏗 Build and publish
         # Pinned to a tag whose builder image is actually published: newer
         # action tags exist without a matching ghcr.io/home-assistant/*-builder.
-        uses: home-assistant/builder@2026.03.0
+        uses: home-assistant/builder@2026.03.2
         with:
           args: |
             --${{ matrix.arch }} \

@@ -19,8 +19,8 @@
   "author": "Pablo Antonelli",
   "license": "Apache-2.0",
   "dependencies": {
-    "axios": "1.21.1",
-    "baileys": "7.0.0-rc14",
+    "axios": "1.23.0",
+    "baileys": "7.3.0",
     "cors": "2.8.6",
     "eventemitter2": "6.4.9",
     "express": "5.3.0",
@@ -30,8 +30,8 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "jsdom": "31.0.1",
+    "jsdom": "31.3.0",
     "supertest": "7.3.2",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   }
 }
